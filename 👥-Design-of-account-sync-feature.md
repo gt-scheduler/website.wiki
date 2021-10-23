@@ -21,13 +21,27 @@
   //    (instead to be stored in separate ui state)
   ```
 
-### Account login
+### Account login: :heavy_check_mark: (for the most part)
 
-- Using Firebase UI Web for React: https://github.com/firebase/firebaseui-web-react
-- Goal: local state, upon first login it gets uploaded to Firebase
+- [x] Using Firebase UI Web for React: https://github.com/firebase/firebaseui-web-react
+- [ ] Goal: local state, upon first login it gets uploaded to Firebase
   - If logged out, local state remains
-- Add `AccountContext` to app that contains state of login, and is loaded under the `AppDataLoader`
-- Add UI to top right with auth state, and shift around items in the header to make room
+  - (need to add some sort of reconciliation functionality)
+- [x] Add `AccountContext` to app that contains state of login, and is loaded under the `AppDataLoader`
+- [x] Add UI to top right with auth state, and shift around items in the header to make room
+- [ ] TODO: make the UI better on mobile displays
+
+#### Logged out image
+
+![logged out](https://i.imgur.com/Xulu596.png)
+
+#### Logged in image
+
+![logged in](https://i.imgur.com/StArwsc.png)
+
+#### Log in modal image
+
+![log in modal](https://i.imgur.com/uF0R61Q.png)
 
 ### Document storage
 
