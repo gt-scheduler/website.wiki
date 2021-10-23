@@ -4,6 +4,12 @@
 - Document storage via [Firebase Cloud Firestore](https://firebase.google.com/docs/firestore)
 - Separation of state into account data (list of schedule terms, schedule versions) and view state (current schedule term, current schedule version, light/dark mode)
 
+### Separation of state
+
+- Separate state into:
+  - Account state
+  - UI state (excl. light/dark mode)
+
 ### Account login
 
 - Using Firebase UI Web for React: https://github.com/firebase/firebaseui-web-react
@@ -11,7 +17,5 @@
   - If logged out, local state remains
 
 ### Document storage
-
-### Separation of state
 
 
