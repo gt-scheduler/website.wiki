@@ -6,6 +6,10 @@
 
 ### Account login
 
+- Using Firebase UI Web for React: https://github.com/firebase/firebaseui-web-react
+- Goal: local state, upon first login it gets uploaded to Firebase
+  - If logged out, local state remains
+
 ### Document storage
 
 ### Separation of state
