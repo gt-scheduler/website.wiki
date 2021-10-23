@@ -30,6 +30,7 @@
 - [x] Add `AccountContext` to app that contains state of login, and is loaded under the `AppDataLoader`
 - [x] Add UI to top right with auth state, and shift around items in the header to make room
 - [ ] TODO: make the UI better on mobile displays
+- [ ] TODO clean up app skeletons to not need each variant and instead change based on props
 
 #### Logged out image
 
@@ -45,4 +46,6 @@
 
 ### Document storage
 
-
+- [ ] Use a single document-per-user's account data with the full JSON stored
+- [ ] Upon initial login, upload this
+- [ ] Any updates cause a write, transparently to the rest of the stack
