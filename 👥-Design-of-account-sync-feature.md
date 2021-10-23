@@ -2,13 +2,24 @@
 
 - Account login via [Firebase Authentication](https://firebase.google.com/docs/auth)
 - Document storage via [Firebase Cloud Firestore](https://firebase.google.com/docs/firestore)
-- Separation of state into account data (list of schedule terms, schedule versions) and view state (current schedule term, current schedule version, light/dark mode)
+- Separation of state into schedule data (list of schedule terms, schedule versions) and view state (current schedule term, current schedule version, light/dark mode)
 
-### Separation of state
+### Separation of state & schedule data v2: :heavy_check_mark: 
 
-- Separate state into:
-  - Account state
-  - UI state (excl. light/dark mode)
+- [x] Separate state into:
+  - schedule data
+  - UI state (not including light/dark mode since that is a separate local storage key)
+    - This uses a new hook, `useLocalStorageNoSync`, which is based on https://usehooks.com/useLocalStorage. This does not sync changes across tabs, unlike `useLocalStorageState` (from https://github.com/astoilkov/use-local-storage-state), which is used in the schedule data.
+- [x] Add schedule data v2:
+  ```
+  // Version 2 schedule data (2021-10-23)
+  // ===================================
+  //  - addition of unique keys for schedule versions
+  //  - addition of createdAt fields for schedule versions
+  //    to provide natural, reconcilable, sort order
+  //  - removal of all `currentIndex` and `currentTerm` fields
+  //    (instead to be stored in separate ui state)
+  ```
 
 ### Account login
 
