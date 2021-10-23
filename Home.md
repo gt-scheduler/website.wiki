@@ -1,6 +1,6 @@
 Welcome to the website wiki!
 
-This is a source of documentation for the main GT scheduler website.
+This is a source of documentation for the main GT scheduler website. It isn't exhaustive, and at the moment only includes non-user-facing documentation (though user-facing docs would be a welcome addition).
 
 Pages:
 
