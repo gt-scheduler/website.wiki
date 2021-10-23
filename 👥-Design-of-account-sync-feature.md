@@ -26,6 +26,8 @@
 - Using Firebase UI Web for React: https://github.com/firebase/firebaseui-web-react
 - Goal: local state, upon first login it gets uploaded to Firebase
   - If logged out, local state remains
+- Add `AccountContext` to app that contains state of login, and is loaded under the `AppDataLoader`
+- Add UI to top right with auth state, and shift around items in the header to make room
 
 ### Document storage
 
