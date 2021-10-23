@@ -50,3 +50,4 @@
 - [ ] Use a single document-per-user's account data with the full JSON stored
 - [ ] Upon initial login, upload this
 - [ ] Any updates cause a write, transparently to the rest of the stack
+- [ ] TODO disable firebase integration when running locally without credentials
