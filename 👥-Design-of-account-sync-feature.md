@@ -31,8 +31,8 @@
 - [x] Add UI to top right with auth state, and shift around items in the header to make room
 - [x] Make the UI usable on mobile displays
 - [x] Clean up app skeletons to not need each variant and instead change based on props
-- [ ] Fix the tooltip upon copying CRNs to use a sane approach
-- [ ] Add dark mode theming to email flow
+- [x] Add dark mode theming to email flow
+- [ ] (future) Fix the tooltip upon copying CRNs to use a sane approach
 
 #### Logged out image
 
@@ -51,7 +51,7 @@
 - [x] Use a single document-per-user's account data with the full JSON stored
 - [x] Upon initial login, upload this
 - [x] Any updates cause a write, transparently to the rest of the stack
-- [ ] TODO disable firebase integration when running locally without credentials
 - [ ] Fix Firestore console warning
+- [ ] (future) TODO disable firebase integration when running locally without credentials
 
 ![account sync working between browsers](https://i.imgur.com/jPsqks3.png)
