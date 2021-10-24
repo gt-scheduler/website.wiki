@@ -51,7 +51,7 @@
 - [x] Use a single document-per-user's account data with the full JSON stored
 - [x] Upon initial login, upload this
 - [x] Any updates cause a write, transparently to the rest of the stack
-- [ ] Fix Firestore console warning
+- [x] Fix Firestore console warning
 - [ ] (future) TODO disable firebase integration when running locally without credentials
 
 ![account sync working between browsers](https://i.imgur.com/jPsqks3.png)
