@@ -30,7 +30,7 @@
 - [x] Add `AccountContext` to app that contains state of login, and is loaded under the `AppDataLoader`
 - [x] Add UI to top right with auth state, and shift around items in the header to make room
 - [ ] TODO: make the UI better on mobile displays
-- [ ] TODO clean up app skeletons to not need each variant and instead change based on props
+- [x] Clean up app skeletons to not need each variant and instead change based on props
 - [ ] Fix the tooltip upon copying CRNs to use a sane approach
 
 #### Logged out image
