@@ -24,7 +24,7 @@
 ### Account login: :heavy_check_mark: (for the most part)
 
 - [x] Using Firebase UI Web for React: https://github.com/firebase/firebaseui-web-react
-- [ ] Goal: local state, upon first login it gets uploaded to Firebase
+- [x] Goal: local state, upon first login it gets uploaded to Firebase
   - If logged out, local state remains
   - (need to add some sort of reconciliation functionality)
 - [x] Add `AccountContext` to app that contains state of login, and is loaded under the `AppDataLoader`
