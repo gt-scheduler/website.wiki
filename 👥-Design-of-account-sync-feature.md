@@ -52,6 +52,7 @@
 - [x] Upon initial login, upload this
 - [x] Any updates cause a write, transparently to the rest of the stack
 - [x] Fix Firestore console warning
+- [ ] (future) add production Firebase app, security
 - [ ] (future) TODO disable firebase integration when running locally without credentials
 
 ![account sync working between browsers](https://i.imgur.com/jPsqks3.png)
