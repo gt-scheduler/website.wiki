@@ -4,7 +4,7 @@
 - Document storage via [Firebase Cloud Firestore](https://firebase.google.com/docs/firestore)
 - Separation of state into schedule data (list of schedule terms, schedule versions) and view state (current schedule term, current schedule version, light/dark mode)
 
-### Separation of state & schedule data v2: :heavy_check_mark: 
+### Separation of state & schedule data v2
 
 - [x] Separate state into:
   - schedule data
@@ -34,15 +34,15 @@
 - [x] Add dark mode theming to email flow
 - [ ] (future) Fix the tooltip upon copying CRNs to use a sane approach
 
-#### Logged out image
+#### Image: logged out
 
 ![logged out](https://i.imgur.com/Xulu596.png)
 
-#### Logged in image
+#### Image: logged in
 
 ![logged in](https://i.imgur.com/StArwsc.png)
 
-#### Log in modal image
+#### Image: log in modal
 
 ![log in modal](https://i.imgur.com/uF0R61Q.png)
 
@@ -54,5 +54,7 @@
 - [x] Fix Firestore console warning
 - [ ] (future) add production Firebase app, security
 - [ ] (future) TODO disable firebase integration when running locally without credentials
+
+#### Image: account sync working between browsers
 
 ![account sync working between browsers](https://i.imgur.com/jPsqks3.png)
